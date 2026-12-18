@@ -405,5 +405,3 @@ bold-win.com, 1145, RESELLER, 71746737d0bab951
 conversantmedia.com, 100269, RESELLER, 03113cd04947736d
 rubiconproject.com, 27714, RESELLER, 0bfd66d529a55807
 
-# Meta Audience Network (işletme kimliği 1849130819831666; developers.facebook.com › Audience Network › App-ads.txt)
-facebook.com, 1849130819831666, RESELLER, c3e20eee3f780d68
